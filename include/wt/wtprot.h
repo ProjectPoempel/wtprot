@@ -38,6 +38,7 @@ extern "C" {
 #define WTP_VBIT_PM10 (uint32_t)1 << 3
 #define WTP_VBIT_PM25 (uint32_t)1 << 4
 #define WTP_VBIT_CO2 (uint32_t)1 << 5
+#define WTP_VBIT_LUX (uint32_t)1 << 6
 
 // Status Bitmasks
 #define WTP_SBIT_FAULT (uint64_t)1 << 0
@@ -82,7 +83,8 @@ typedef enum {
     WTP_VID_AIR_PRESSURE = 0x03,
     WTP_VID_PM10 = 0x04,
     WTP_VID_PM25 = 0x05,
-    WTP_VID_CO2 = 0x06
+    WTP_VID_CO2 = 0x06,
+    WTP_VID_LUX = 0x07
 } wtp_value_id_t;
 
 // Packet IDs
